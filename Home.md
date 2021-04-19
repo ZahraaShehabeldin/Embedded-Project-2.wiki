@@ -45,3 +45,5 @@ The prime objectives of this project are:
 ## Architecture
 The Block diagram is used to describe the system:
 ![Block diagram](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Embedded_Pr2%20(1).png)
+This picture is a demo for the actual parking:
+![demo](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg)
