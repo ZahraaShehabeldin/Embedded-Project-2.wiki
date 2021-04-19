@@ -48,7 +48,7 @@ The Block diagram is used to describe the system: \
 <br/>
 
 This picture is a demo of the actual parking: 
-![demo](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg) 
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="350" height="300"/>
 
 ## Potential improvements
 
@@ -67,6 +67,6 @@ This picture is a demo of the actual parking:
 - Week 4: Finalize the project and do more testing
 
 ## References
-Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
-Lad, Hitesh, and Vibhuti Joshi. “Vehicle Parking Management Using Embedded System.” International Journal of Engineering Science and Innovative Technology (IJESIT), July 2013.
-Reve, Satish, and Sonal Choudhri. “Management of Car Parking System Using Wireless Sensor Network.” International Journal of Emerging Technology and Advanced Engineering, July 2012. 
+* Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
+* Lad, Hitesh, and Vibhuti Joshi. “Vehicle Parking Management Using Embedded System.” International Journal of Engineering Science and Innovative Technology (IJESIT), July 2013.
+* Reve, Satish, and Sonal Choudhri. “Management of Car Parking System Using Wireless Sensor Network.” International Journal of Emerging Technology and Advanced Engineering, July 2012. 
