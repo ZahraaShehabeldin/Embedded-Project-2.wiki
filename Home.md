@@ -71,7 +71,7 @@ example of how the parking area looks like:
 Kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
 
 ## Video presentation link
-Find the proposal video at [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
+Find the proposal video at [this link](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
  
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
