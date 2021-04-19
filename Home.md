@@ -35,10 +35,10 @@ The prime objectives of this project are:
 
 ### Hardware components:
 * STM32 Nucleo-32: STM32L432KC 
- * The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. It has 32-pins. These pins can be configured to work as input GPIO pins or as output pins to drive different modules like LEDs, relays, etc, as well as different alternative functions.
+  * The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. It has 32-pins. These pins can be configured to work as input GPIO pins or as output pins to drive different modules like LEDs, relays, etc, as well as different alternative functions.
 * Bluetooth Module: HC-06 
- * This module can be embedded in the customer applications. In this system, a Bluetooth module is used for booking slots at the entrance.
+  * This module can be embedded in the customer applications. In this system, a Bluetooth module is used for booking slots at the entrance.
 * Sharp GP2Y0A02YK0F IR sensors 
- * An IR sensor is an electronic device that emits in order to sense some aspects of the surroundings. In this system, an IR sensor is used to detect the vehicle's existence at the parking lot.
+  * An IR sensor is an electronic device that emits in order to sense some aspects of the surroundings. In this system, an IR sensor is used to detect the vehicle's existence at the parking lot.
 * 5v power supply
 
