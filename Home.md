@@ -54,7 +54,7 @@ This picture is a demo of the actual parking:
 ## Potential improvements
 
 - The driver can get a password via Bluetooth at the main parking entrance that will be used while entering the chosen parking slot.
--  A keypad and a boom bar will be provided at every slot. The password is entered in a keypad, and if it’s correct a boom bar will open and the driver gets access to enter the parking, otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
+-  A keypad and a boom barrier will be provided at every slot. The password is entered in a keypad, and if it’s correct a boom barrier will open and the driver gets access to enter the parking, otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
 
 - Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction we are implementing over one lane but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
 
