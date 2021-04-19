@@ -48,7 +48,8 @@ The Block diagram is used to describe the system: \
 <br/>
 
 This picture is a demo of the actual parking: 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="350" height="300"/>
+
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="350" height="350"/>
 
 ## Potential improvements
 
