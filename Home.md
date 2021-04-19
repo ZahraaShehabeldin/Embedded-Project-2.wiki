@@ -20,4 +20,25 @@ Example scenario:
 * The MCU changes the display to mark slot 6 as ‘occupied’ accordingly.
 * Once the park becomes free again, the IR will detect it and it will be marked as ‘available’ in the display.
 
+## Objective
+
+The main objective of this project is to implement a smart parking system in order to reduce the problems such as traffic congestion in parking spaces.
+The prime objectives of this project are:
+* Provide a new and more organized method to park a vehicle.
+* Provide information about the vacant slot where the vehicle has to be parked.
+* Provide proper management with context to traffic management in parking areas, thus saving time for the driver.
+
+## Components
+### Software components:
+* Keil uVision 5
+* STM32CubeMX
+
+### Hardware components:
+* STM32 Nucleo-32: STM32L432KC 
+ * The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. It has 32-pins. These pins can be configured to work as input GPIO pins or as output pins to drive different modules like LEDs, relays, etc, as well as different alternative functions.
+* Bluetooth Module: HC-06 
+ * This module can be embedded in the customer applications. In this system, a Bluetooth module is used for booking slots at the entrance.
+* Sharp GP2Y0A02YK0F IR sensors 
+ * An IR sensor is an electronic device that emits in order to sense some aspects of the surroundings. In this system, an IR sensor is used to detect the vehicle's existence at the parking lot.
+* 5v power supply
 
