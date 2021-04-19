@@ -43,4 +43,4 @@ The prime objectives of this project are:
 * 5v power supply
 
 ## Architecture
-![Block diagram](https://drive.google.com/file/d/1LBZL2NHui8HqZndadpZkswwIZ6wuPMjV/view?usp=sharing)
+![image2](https://drive.google.com/file/d/1LBZL2NHui8HqZndadpZkswwIZ6wuPMjV/view?usp=sharing)
