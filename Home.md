@@ -42,3 +42,5 @@ The prime objectives of this project are:
   * An IR sensor is an electronic device that emits in order to sense some aspects of the surroundings. In this system, an IR sensor is used to detect the vehicle's existence at the parking lot.
 * 5v power supply
 
+## Architecture
+![](https://drive.google.com/file/d/1LBZL2NHui8HqZndadpZkswwIZ6wuPMjV/view?usp=sharing)
