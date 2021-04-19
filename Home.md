@@ -47,23 +47,26 @@ The Block diagram is used to describe the system: \
 ![Block diagram](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Embedded_Pr2%20(1).png) \
 <br/>
 
-This picture is a demo of the actual parking: \ 
-![demo](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg) \
+This picture is a demo of the actual parking: 
+![demo](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg) 
 
 ## Potential improvements
 
-The driver can get a password via Bluetooth at the main parking entrance that will be used while entering the chosen parking slot. A keypad and a boom bar will be provided at every slot. The password is entered in a keypad, and if it’s correct a boom bar will open and the driver gets access to enter the parking, otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
-Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction we are implementing over one lane but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
-We will start by displaying via Teraterm, but we consider using an LCD monitor
-Using wireless IR sensors 
+- The driver can get a password via Bluetooth at the main parking entrance that will be used while entering the chosen parking slot.
+-  A keypad and a boom bar will be provided at every slot. The password is entered in a keypad, and if it’s correct a boom bar will open and the driver gets access to enter the parking, otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
+
+- Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction we are implementing over one lane but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
+
+- We will start by displaying via Teraterm, but we consider using an LCD monitor
+- Using wireless IR sensors 
 
 ## Proposed Timeline
-Week 1: Start implementing the connections
-Week 2: Test & tune the sensors with the MCU
-Week 3: Whole system testing, tuning & debugging
-Week 4: Finalize the project and do more testing
-References
+- Week 1: Start implementing the connections
+- Week 2: Test & tune the sensors with the MCU
+- Week 3: Whole system testing, tuning & debugging
+- Week 4: Finalize the project and do more testing
 
+## References
 Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
 Lad, Hitesh, and Vibhuti Joshi. “Vehicle Parking Management Using Embedded System.” International Journal of Engineering Science and Innovative Technology (IJESIT), July 2013.
 Reve, Satish, and Sonal Choudhri. “Management of Car Parking System Using Wireless Sensor Network.” International Journal of Emerging Technology and Advanced Engineering, July 2012. 
