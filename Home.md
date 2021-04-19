@@ -43,5 +43,5 @@ The prime objectives of this project are:
 * 5v power supply
 
 ## Architecture
-![Block](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Embedded_Pr2%20(1).png)
+The Block diagram is used to describe the system:
 ![Block diagram](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Embedded_Pr2%20(1).png)
