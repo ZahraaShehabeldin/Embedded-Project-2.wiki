@@ -47,9 +47,9 @@ The Block diagram is used to describe the system: \
 ![Block diagram](https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Embedded_Pr2%20(1).png) \
 <br/>
 
-This picture is a demo of the actual parking: 
+example of how the parking area looks like: 
 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="450" height="350"/>
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="350" height="250"/>
 
 ## Potential improvements
 
@@ -66,6 +66,13 @@ This picture is a demo of the actual parking:
 - Week 2: Test & tune the sensors with the MCU
 - Week 3: Whole system testing, tuning & debugging
 - Week 4: Finalize the project and do more testing
+
+## Slides link
+
+ https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing
+
+## Video presentation link
+
 
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
