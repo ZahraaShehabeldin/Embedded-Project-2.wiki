@@ -68,13 +68,11 @@ example of how the parking area looks like:
 - Week 4: Finalize the project and do more testing
 
 ## Slides link
-
- https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing
+Kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
 
 ## Video presentation link
-Kindly, find the proposal video at [this link]().  
-For the slides, check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
-
+Find the proposal video at [this link](7oty el link hnaaa).  
+ 
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
 * Lad, Hitesh, and Vibhuti Joshi. “Vehicle Parking Management Using Embedded System.” International Journal of Engineering Science and Innovative Technology (IJESIT), July 2013.
