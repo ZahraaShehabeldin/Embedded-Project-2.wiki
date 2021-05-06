@@ -72,7 +72,12 @@ Front View
 
 /Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 1/Screen Shot 2021-05-06 at 5.35.04 AM.png
 
-## Implemented Code Structure
+## Implementations
+
+### Code Structure:
+1.
+2.
+
 
 ### Technical challenges:
 1. OLED configuration and integration to the system.
