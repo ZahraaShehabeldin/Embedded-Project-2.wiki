@@ -67,11 +67,11 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 #### Circuitry Connections: 
 Top View
 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg"/>
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg" width="350" height="350"/>
 
 Front View
 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM (1).jpeg"/>
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM (1).jpeg" width="350" height="250"/>
 
 ## Implementations
 
