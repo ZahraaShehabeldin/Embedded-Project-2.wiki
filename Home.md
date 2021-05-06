@@ -43,11 +43,12 @@ The prime objectives of this project are:
 
 It is be implemented using a WiFi TCP connection between a centralized master of an ESP 8226 microcontroller with a built-in wifi module that is connected to many slaves of STM32 microcontrollers through an external WiFi module.
 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking%20diagram.PNG"/>
-
-#### Current system architecture: 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/large%20scsle%20system.PNG"/>
 <br/>
+
+#### Current system architecture: 
+
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking%20diagram.PNG"/>
 
 ### Example of how the parking area looks like: 
 
@@ -67,7 +68,7 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 #### Circuitry Connections: 
 Top View
 
-<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg" width="350" height="350"/>
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg" width="350" height="250"/>
 
 Front View
 
