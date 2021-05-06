@@ -82,7 +82,7 @@ Front View
 * * To implement synchronization between multiple tasks
 
 * Main Functions
- * Reading sensors
+   * Reading sensors
  * Displaying on OLED
  * Handling booking through BT
  * Controlling DC Motor
