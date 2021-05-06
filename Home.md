@@ -67,18 +67,29 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 #### Circuitry Connections: 
 Top View
 
-/Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 1/Screen Shot 2021-05-06 at 5.34.43 AM.png
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg"/>
 
 Front View
 
-/Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 1/Screen Shot 2021-05-06 at 5.35.04 AM.png
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM (1).jpeg"/>
 
 ## Implementations
 
 ### Code Structure:
-1.
-2.
 
+* FreeRTOS
+* * Achieves a Real-time based system
+* * To implement synchronization between multiple tasks
+
+* Main Functions
+* * Reading sensors
+* * Displaying on OLED
+* * Handling booking through BT
+* * Controlling DC Motor
+
+* Libraries
+* * OLED
+* * DC Motor
 
 ### Technical challenges:
 1. OLED configuration and integration to the system.
