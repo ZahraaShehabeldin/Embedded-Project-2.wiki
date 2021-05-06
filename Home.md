@@ -78,18 +78,18 @@ Front View
 ### Code Structure:
 
 * FreeRTOS
-* * Achieves a Real-time based system
-* * To implement synchronization between multiple tasks
+   * Achieves a Real-time based system
+   * Used to implement synchronization between multiple tasks
 
 * Main Functions
    * Reading sensors
- * Displaying on OLED
- * Handling booking through BT
- * Controlling DC Motor
+   * Displaying on OLED
+   * Handling booking through BT
+   * Controlling DC Motor
 
 * Libraries
-** OLED
-** DC Motor
+   * OLED
+   * DC Motor
 
 ### Technical challenges:
 1. OLED configuration and integration to the system.
