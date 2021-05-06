@@ -49,16 +49,17 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/large%20scsle%20system.PNG"/>
 <br/>
 
-Example of how the parking area looks like: 
+### Example of how the parking area looks like: 
 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking.jpg" width="350" height="250"/>
 
-Example scenario:
+### Example scenario:
 * A car driver enters the parking area and chooses slot no.6 out of the displayed available slots. 
 * Slot 6 is then marked "Booked", so it can’t be chosen by the next driver in line.
 * When the driver parks his car in slot 6, the IR sensor will detect that the slot is occupied and send this data to the MCU to mark the parking status as "Full".
 * However if the driver didn't reach his parking slot within a duration of 10 mins, the parking status is then changed into "Empty".
 * Once the park becomes free again, the IR will detect it, and it will be marked as "Empty" in the display.
+<br/>
 
 /Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 1/Screen Shot 2021-05-06 at 4.36.39 AM.png
 
