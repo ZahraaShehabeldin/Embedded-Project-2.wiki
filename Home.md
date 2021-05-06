@@ -82,14 +82,14 @@ Front View
 * * To implement synchronization between multiple tasks
 
 * Main Functions
-* * Reading sensors
-* * Displaying on OLED
-* * Handling booking through BT
-* * Controlling DC Motor
+ * Reading sensors
+ * Displaying on OLED
+ * Handling booking through BT
+ * Controlling DC Motor
 
 * Libraries
-* * OLED
-* * DC Motor
+** OLED
+** DC Motor
 
 ### Technical challenges:
 1. OLED configuration and integration to the system.
