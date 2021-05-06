@@ -61,10 +61,10 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 * Once the park becomes free again, the IR will detect it, and it will be marked as "Empty" in the display.
 <br/>
 
-file:///D:/Downloads/fc.jpeg
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/fc.jpeg" width="350" height="250"/>
+
 
 #### Circuitry Connections: 
-
 Top View
 
 /Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 1/Screen Shot 2021-05-06 at 5.34.43 AM.png
