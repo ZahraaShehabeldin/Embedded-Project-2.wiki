@@ -4,9 +4,9 @@ This project is done for the Embedded Systems Course at the American University 
 Instructor: Dr. Mohamed Shalan <br/>
 
 Done By:
-- Dareen Hussein (ID: 900170917)
-- Marwa Sulaiman (ID: 900172284)
-- Zahraa Shehabeldin (ID: 900171683)<br/>
+- Dareen Hussein 
+- Marwa Sulaiman 
+- Zahraa Shehabeldin <br/>
 
 ## Project Idea
 We propose an embedded based car parking system that presents a solution to better organize and monitor the free and occupied parking spaces and reduce the parking traffics and time wastages.
