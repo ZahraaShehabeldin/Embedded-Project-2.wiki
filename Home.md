@@ -11,14 +11,14 @@ Done By:
 ## Project Idea
 We propose an embedded based car parking system that presents a solution to better organize and monitor the free and occupied parking spaces and reduce the parking traffics and time wastages.
 
-The car parking system proposes pre-booking of parking slots at the entrance. To clarify, the available, occupied and booked parking slots are shown on a screen in the entrance, and the driver gets to choose one of the available slots to book through a message sent by his/her phone. The MCU is connected to a Bluetooth module that receives this booking and changes the chosen slot from ‘available’ to ‘reserved’ on the screen, and once the driver parks the car; the slot will be displayed as ‘occupied’. All the parking slots are provided with IR sensors that detect whether each slot is occupied or not and sends this information to the MCU on a real-time basis so it always displays accurate data. 
+The car parking system proposes pre-booking of parking slots at the entrance. To clarify, the available, occupied, and booked parking slots are shown on a screen in the entrance, and the driver gets to choose one of the available slots to book through a message sent by his/her phone. The MCU is connected to a Bluetooth module that receives this booking and changes the chosen slot from ‘available’ to ‘reserved’ on the screen, and once the driver parks the car, the slot will be displayed as ‘occupied.’ All the parking slots are provided with IR sensors that detect whether each slot is occupied or not and sends this information to the MCU on a real-time basis, so it always displays accurate data. 
 
 Example scenario:
 * A car driver enters the parking area and chooses slot no.6 out of the displayed available slots. 
-* Slot 6 is marked reserved so it can’t be chosen by the next driver in line.
+* Slot 6 is marked reserved, so it can’t be chosen by the next driver in line.
 * When the driver parks his car in slot 6, the IR sensor will detect that the slot is occupied and send this data to the MCU.
 * The MCU changes the display to mark slot 6 as ‘occupied’ accordingly.
-* Once the park becomes free again, the IR will detect it and it will be marked as ‘available’ in the display.
+* Once the park becomes free again, the IR will detect it, and it will be marked as ‘available’ in the display.
 
 ## Objective
 
@@ -35,12 +35,14 @@ The prime objectives of this project are:
 
 ### Hardware components:
 * STM32 Nucleo-32: STM32L432KC 
-  * The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features, provided by the STM32 microcontroller. It has 32-pins. These pins can be configured to work as input GPIO pins or as output pins to drive different modules like LEDs, relays, etc, as well as different alternative functions.
+  * The STM32 Nucleo-32 board provides an affordable and flexible way for users to try out new concepts and build prototypes by choosing from the various combinations of performance and power consumption features provided by the STM32 microcontroller. It has 32-pins. These pins can be configured to work as input GPIO pins or as output pins to drive different modules like LEDs, relays, etc., as well as different alternative functions.
 * Bluetooth Module: HC-06 
   * This module can be embedded in the customer applications. In this system, a Bluetooth module is used for booking slots at the entrance.
 * Sharp GP2Y0A02YK0F IR sensors 
   * An IR sensor is an electronic device that emits in order to sense some aspects of the surroundings. In this system, an IR sensor is used to detect the vehicle's existence at the parking lot.
 * 5v power supply
+* DC motor (Small Toy DC Motor 3 to 9 Vdc)
+* Quadruple Half-H Drivers (L293D)
 
 ## Architecture
 The Block diagram is used to describe the system: \
@@ -54,9 +56,9 @@ example of how the parking area looks like:
 ## Potential improvements
 
 - The driver can get a password via Bluetooth at the main parking entrance that will be used while entering the chosen parking slot.
--  A keypad and a boom barrier will be provided at every slot. The password is entered in a keypad, and if it’s correct a boom barrier will open and the driver gets access to enter the parking, otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
+-  A keypad and a boom barrier will be provided at every slot. The password is entered in a keypad, and if it’s correct, a boom barrier will open, and the driver gets access to enter the parking. Otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
 
-- Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction we are implementing over one lane but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
+- Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction, we are implementing over one lane, but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
 
 - We will start by displaying via Teraterm, but we consider using an LCD monitor
 - Using wireless IR sensors 
@@ -72,6 +74,32 @@ Kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mo
 
 ## Video presentation link
 Find the proposal video at [this link](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
+
+# Project phase 2
+------------------------------------
+- #### Large scale architecture:
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/parking%20diagram.PNG"/>
+
+- #### Improves system diagram: 
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/large%20scsle%20system.PNG"/>
+
+- #### System Flowchart
+
+### Technical challenges for this phase:
+1. OLED configuration and integration to the system.
+2. Booking system implementation.
+3. Researching system large scale.
+4. Microcontroller malfunctioning.
+5. Integrating system modules.
+
+### Next Milestone:
+1. Add the Booking system via BT using Android Mobile Application.
+2. Completing the DC Motor entrance gate and integrate Red/Green LEDs.
+3. Whole system testing, tuning & debugging.
+4. Finalize the project and do more testing.
+ 
+
+
  
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
