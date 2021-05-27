@@ -107,7 +107,11 @@ Front View
    * DC Motor
 
 ### Code Flow:
-The system is implemented using FreeRTOS to be a real-time implementation of the parking system. It includes 4 main tasks. The first task for controlling the main entrance gate of the parking. This task includes the control of the DC motor and an IR sensor control. The second task for detecting the sot status. The third task for and displaying the status of the parking slots on the OLED that is located at the entrance gate. The last task for booking and validating the slot selection. When a car arrived at the main entrance, using task 1, the IR sensor at the entrance gate detects it, and if the car driver chooses one of the unavailable slots a message will be sent to choose another slot. When an available slot has selected the status of the slot will change at the display from being available to be booked and the DC motor at the entrance will open the car barrier then close it after the car passes. When the car park successfully in the chosen slot the status of the slot on the display at the main entrance will be changed from booked to full. 
+The system is implemented using FreeRTOS to be a real-time implementation of the parking system. It includes 4 main tasks: 
+* The first task for controlling the main entrance gate of the parking. This task includes the control of the DC motor and an IR sensor control. 
+* The second task for detecting the sot status. 
+* The third task for and displaying the status of the parking slots on the OLED that is located at the entrance gate. 
+* The last task for booking and validating the slot selection. When a car arrived at the main entrance, using task 1, the IR sensor at the entrance gate detects it, and if the car driver chooses one of the unavailable slots a message will be sent to choose another slot. When an available slot has selected the status of the slot will change at the display from being available to be booked and the DC motor at the entrance will open the car barrier then close it after the car passes. When the car park successfully in the chosen slot the status of the slot on the display at the main entrance will be changed from booked to full. 
 
 
 ### Technical challenges:
