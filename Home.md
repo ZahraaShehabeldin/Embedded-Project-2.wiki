@@ -22,9 +22,9 @@ The prime objectives of this project are:
 * Provide proper management with context to traffic management in parking areas, thus saving time for the driver.
 
 ## Milestones
-- Phase 1: Set on the Project Idea and design the Proposal.
-- Phase 2: Implement the system basic connections then test & tune the IR sensors with the MCU and start the bluetooth booking system.
-- Final Phase: Fix the errors faced in implementation of phase 2. Then add the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
+- Phase 0: Set on the Project Idea and design the Proposal.
+- Phase 1: Implement the system basic connections then test & tune the IR sensors with the MCU and start the bluetooth booking system.
+- Phase 2: Fix the errors faced in implementation of phase 1. Then add the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
 
 ## Components
 ### Software components:
@@ -70,7 +70,7 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/fc.jpeg" width="400" height="550"/>
 
 
-#### Circuitry Connections (Phase 2): 
+#### Circuitry Connections (Phase 1): 
 Top View
 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg" width="350" height="250"/>
@@ -79,7 +79,7 @@ Front View
 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM (1).jpeg" width="350" height="250"/>
 
-#### Circuitry Connections (Final Phase):
+#### Circuitry Connections (Phase 2):
 Top View
 
 <>
@@ -125,16 +125,16 @@ Front View
 - Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction, we are implementing over one lane, but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
 
 ## Slides link
-For Phase 1, kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
+For Phase 0 slides, kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
 
-For Phase 2, kindly check [this link](https://docs.google.com/presentation/d/1XmCyIk8GSd0yji6glnmEbfAMFlizP-_yew1aWbW0Km8/edit?usp=sharing).
+For Phase 1 slides, kindly check [this link](https://docs.google.com/presentation/d/1XmCyIk8GSd0yji6glnmEbfAMFlizP-_yew1aWbW0Km8/edit?usp=sharing).
 
 ## Video presentation link
-For Phase 1, find the proposal video [here](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
+For Phase 0, find the proposal video [here](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
 
-For Phase 2, find the demo video [here](https://drive.google.com/file/d/1g6oaHcHdrlzaMgjIEIEJfCR8ly4W4v2O/view?usp=sharing).
+For Phase 1, find the demo video [here](https://drive.google.com/file/d/1g6oaHcHdrlzaMgjIEIEJfCR8ly4W4v2O/view?usp=sharing).
 
-While for the Final Phase, find its demo video [here]().
+While for Phase 2, find its demo video [here]().
  
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
