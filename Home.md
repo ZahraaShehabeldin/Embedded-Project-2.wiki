@@ -86,7 +86,7 @@ Top View
 
 Front View
 
-/Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 2/Screen Shot 2021-05-27 at 8.41.01 AM.png
+<img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/Screen Shot 2021-05-27 at 8.41.01 AM.png" width="350" height="250"/>
 
 ## Implementations
 
