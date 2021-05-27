@@ -106,11 +106,11 @@ Front View
 
 - Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction, we are implementing over one lane, but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
 
-## Proposed Timeline
-- Week 1: Start implementing the connections
-- Week 2: Test & tune the sensors with the MCU
-- Week 3: Whole system testing, tuning & debugging
-- Week 4: Finalize the project and do more testing
+## Milestones
+- Phase 1: Set on the Project Idea and design the Proposal.
+- Phase 2: Implement the system connections then test & tune the sensors with the MCU
+- Final Phase: Fix the errors faced in implementation in phase 2. Also, work on the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
+
 
 ## Slides link
 For Phase 1, kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
@@ -118,9 +118,11 @@ For Phase 1, kindly check [this link](https://docs.google.com/presentation/d/16V
 For Phase 2, kindly check [this link](https://docs.google.com/presentation/d/1XmCyIk8GSd0yji6glnmEbfAMFlizP-_yew1aWbW0Km8/edit?usp=sharing).
 
 ## Video presentation link
-For Phase 1, find the proposal video at [this link](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
+For Phase 1, find the proposal video [here](https://drive.google.com/file/d/1PLYriexlz2okmX9REb7Ax7ZrwN9vtZ5j/view?usp=sharingv).
 
-For Phase 2, find the proposal video at [this link]().
+For Phase 2, find the demo video [here](https://drive.google.com/file/d/1g6oaHcHdrlzaMgjIEIEJfCR8ly4W4v2O/view?usp=sharing).
+
+While for the Final Phase, find its demo video [here]().
  
 ## References
 * Bachani, Mamta, et al. “Performance Analysis of Proximity and Light Sensors for Smart Parking.” Procedia Computer Science, vol. 83, 2016, pp. 385–392., doi:10.1016/j.procs.2016.04.200.
