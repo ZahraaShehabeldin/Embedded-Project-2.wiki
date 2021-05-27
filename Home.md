@@ -82,11 +82,11 @@ Front View
 #### Circuitry Connections (Phase 2):
 Top View
 
-<>
+/Users/dareenhussein/Downloads/IMG_0222.heic
 
 Front View
 
-<>
+/Users/dareenhussein/Downloads/IMG_0223.HEIC
 
 ## Implementations
 
