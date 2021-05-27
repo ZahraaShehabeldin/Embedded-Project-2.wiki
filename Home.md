@@ -9,7 +9,7 @@ Done By:
 - Zahraa Shehabeldin <br/>
 
 ## Project Idea
-We propose an embedded based car parking system that presents a solution to better organize and monitor the free and occupied parking spaces and reduce the parking traffics and time wastages.
+We propose an embedded-based car parking system that presents a solution to better organize and monitor the free and occupied parking spaces and reduce the parking traffics and time wastages.
 
 The car parking system proposes booking to parking slots at the entrance. To clarify, the available, occupied, and booked parking slots are shown on a screen in the entrance, and the driver gets to choose one of the available slots to book through a message sent by his/her phone. The MCU is connected to a Bluetooth module that receives this booking and changes the chosen slot from ‘Empty’ to ‘reserved’ on the screen, and once the driver parks the car, the slot will be displayed as ‘Full.’ All the parking slots are provided with IR sensors that detect whether each slot is occupied or not and sends this information to the MCU on a real-time basis, so it always displays accurate data. 
 
@@ -23,7 +23,7 @@ The prime objectives of this project are:
 
 ## Milestones
 - Phase 0: Set on the Project Idea and design the Proposal.
-- Phase 1: Implement the system basic connections then test & tune the IR sensors with the MCU and start the bluetooth booking system.
+- Phase 1: Implement the system basic connections then test & tune the IR sensors with the MCU and start the Bluetooth booking system.
 - Phase 2: Fix the errors faced in implementation of phase 1. Then add the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
 
 ## Components
@@ -107,8 +107,8 @@ Front View
    * DC Motor
 
 ### Code Flow:
+The system is implemented using FreeRTOS to be a real-time implementation of the parking system. It includes 4 main tasks. The first task for controlling the main entrance gate of the parking. This task includes the control of the DC motor and an IR sensor control. The second task for detecting the sot status. The third task for and displaying the status of the parking slots on the OLED that is located at the entrance gate. The last task for booking and validating the slot selection. When a car arrived at the main entrance, using task 1, the IR sensor at the entrance gate detects it, and if the car driver chooses one of the unavailable slots a message will be sent to choose another slot. When an available slot has selected the status of the slot will change at the display from being available to be booked and the DC motor at the entrance will open the car barrier then close it after the car passes. When the car park successfully in the chosen slot the status of the slot on the display at the main entrance will be changed from booked to full. 
 
-"""""""""""""""explain the code here""""""""""""""""""""""
 
 ### Technical challenges:
 1. OLED configuration and integration to the system.
