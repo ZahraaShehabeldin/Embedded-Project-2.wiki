@@ -21,6 +21,11 @@ The prime objectives of this project are:
 * Provide information about the vacant slot where the vehicle has to be parked.
 * Provide proper management with context to traffic management in parking areas, thus saving time for the driver.
 
+## Milestones
+- Phase 1: Set on the Project Idea and design the Proposal.
+- Phase 2: Implement the system basic connections then test & tune the IR sensors with the MCU and start the bluetooth booking system.
+- Final Phase: Fix the errors faced in implementation of phase 2. Then add the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
+
 ## Components
 ### Software components:
 * Keil uVision 5
@@ -65,7 +70,7 @@ It is be implemented using a WiFi TCP connection between a centralized master of
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/fc.jpeg" width="400" height="550"/>
 
 
-#### Circuitry Connections: 
+#### Circuitry Connections (Phase 2): 
 Top View
 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM.jpeg" width="350" height="250"/>
@@ -73,6 +78,15 @@ Top View
 Front View
 
 <img src="https://github.com/ZahraaShehabeldin/Embedded-Project-2/blob/main/WiKi-Images/WhatsApp Image 2021-05-06 at 5.40.18 AM (1).jpeg" width="350" height="250"/>
+
+#### Circuitry Connections (Final Phase):
+Top View
+
+<>
+
+Front View
+
+<>
 
 ## Implementations
 
@@ -92,6 +106,10 @@ Front View
    * OLED
    * DC Motor
 
+### Code Flow:
+
+"""""""""""""""explain the code here""""""""""""""""""""""
+
 ### Technical challenges:
 1. OLED configuration and integration to the system.
 2. Booking system implementation.
@@ -105,12 +123,6 @@ Front View
 -  A keypad and a boom barrier will be provided at every slot. The password is entered in a keypad, and if it’s correct, a boom barrier will open, and the driver gets access to enter the parking. Otherwise, it generates an alarm for security and alerts the administrator for unauthenticated exit/theft.
 
 - Another thing is, implementing this application on a larger scale, as due to time and materials availability restriction, we are implementing over one lane, but further improvements include integrating larger scale with more lanes according to the parking availability and requirements. 
-
-## Milestones
-- Phase 1: Set on the Project Idea and design the Proposal.
-- Phase 2: Implement the system connections then test & tune the sensors with the MCU and start the bluetooth booking system.
-- Final Phase: Fix the errors faced in implementation in phase 2. Also, work on the automatic gate using a DC motor and a sensor detecting the cars at entry. Finally, do a whole system testing and tuning and finalize the project.
-
 
 ## Slides link
 For Phase 1, kindly check [this link](https://docs.google.com/presentation/d/16VzrCFKKfvxo0mosMrF5KoRkvmuDUxT5BY3MVo3UGPo/edit?usp=sharing).
