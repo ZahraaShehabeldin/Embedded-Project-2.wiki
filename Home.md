@@ -82,11 +82,11 @@ Front View
 #### Circuitry Connections (Phase 2):
 Top View
 
-/Users/dareenhussein/Downloads/IMG_0222.heic
+/Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 2/Screen Shot 2021-05-27 at 8.41.20 AM.png
 
 Front View
 
-/Users/dareenhussein/Downloads/IMG_0223.HEIC
+/Users/dareenhussein/Desktop/AUC Files/Spring'21/Embedded/Projects/Project 2/Phase 2/Screen Shot 2021-05-27 at 8.41.01 AM.png
 
 ## Implementations
 
